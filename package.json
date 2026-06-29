@@ -1,0 +1,22 @@
+{
+  "name": "universal-captcha",
+  "version": "1.0.0",
+  "description": "Biblioteca JavaScript com suporte a múltiplos tipos de CAPTCHA, incluindo reCAPTCHA, hCaptcha e Turnstile, oferecendo ferramentas e exemplos para integração em aplicações Node.js.",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "lib/"
+  ],
+  "keywords": [
+    "captcha",
+    "recaptcha",
+    "hcaptcha",
+    "turnstile",
+    "solver",
+    "puppeteer"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^25.2.1"
+  }
+}
